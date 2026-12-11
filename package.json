@@ -1,0 +1,17 @@
+{
+  "name": "star-of-gideon-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only public catalogue API foundation for Star of Gideon Springs LLC",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/server.js", "check": "node --check src/server.js" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.1.5"
+  }
+}
